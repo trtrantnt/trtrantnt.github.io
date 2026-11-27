@@ -60,6 +60,11 @@ badges:
   url: "https://www.credly.com/badges/5f91ff7c-3bb4-49cc-9345-4d303615318d/public_url"
   badge: "https://images.credly.com/size/340x340/images/e090c1e1-dbd4-40f8-bbb3-93cc07884d7f/image.png"
 
+- type: certification
+  name: Technical Support Fundamentals
+  url: "https://coursera.org/share/b76d5dc71a836a647d42ce57b366044a"
+  badge: "files/coursera-tsf.png"
+
 - type: soft-skill-indicator
   name: Problem Solving
   percentage: 80
